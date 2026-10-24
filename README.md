@@ -19,7 +19,22 @@ Edith brings projects, tasks, expenses, and financial reporting into one respons
 | **Clerk authentication** | Managed sign-in, registration, email verification, password recovery, and account settings. Sign-in methods are configured in Clerk. |
 | **Personal workspace**   | Eight currency options, persistent preferences, light/dark themes, and layouts for mobile, tablet, and desktop.                      |
 
+
 ## Technology stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nodejs,express,mongodb" alt="React, TypeScript, Vite, Tailwind CSS, Node.js, Express, MongoDB" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+  <img src="https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white" alt="Clerk" />
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Recharts-1C799D?style=for-the-badge" alt="Recharts" />
+  <img src="https://img.shields.io/badge/Motion-0B0B0B?style=for-the-badge" alt="Motion" />
+  <img src="https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
+</p>
 
 | Layer              | Technologies                                                            |
 | ------------------ | ----------------------------------------------------------------------- |
@@ -30,6 +45,7 @@ Edith brings projects, tasks, expenses, and financial reporting into one respons
 | **Authentication** | Clerk React and Express SDKs                                            |
 | **AI**             | Google Gemini, AI SDK, Zod                                              |
 | **Quality**        | Node.js test runner, Supertest, MongoDB Memory Server, ESLint, Prettier |
+
 
 ## Engineering highlights
 
